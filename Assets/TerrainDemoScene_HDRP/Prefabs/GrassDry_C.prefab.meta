@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 9931e68f25a3ce541ab91462a263ad03
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 145808
+  packageName: Terrain Sample Asset Pack
+  packageVersion: 2.0.1
+  assetPath: Assets/TerrainDemoScene_HDRP/Prefabs/GrassDry_C.prefab
+  uploadId: 511657
